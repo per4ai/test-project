@@ -6,7 +6,7 @@ __Course__: IK032A - Innovativa Digitala Lösningar (Informatics MA, Innovation 
 __**Team: Pilgrimsled**__
 
 - Per Anebert
-- (Other team members was working in project responsible for other parts of the project, but not mentioned here)
+- (Other team members was responsible for other parts of the project, but not mentioned here)
 
 ***
 ***
