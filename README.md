@@ -6,10 +6,7 @@ __Course__: IK032A - Innovativa Digitala Lösningar (Informatics MA, Innovation 
 __**Team: Pilgrimsled**__
 
 - Per Anebert
-- Fredrik Håkansson
-- Kristoffer Ivarsson
-- Fredrik Johansson
-- Lars Johan Oltegen
+- (Other team members was working in project responsible for other parts of the project, but not mentioned here)
 
 ***
 ***
